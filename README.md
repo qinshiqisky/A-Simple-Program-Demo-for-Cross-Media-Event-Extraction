@@ -1,0 +1,2 @@
+# A-Simple-Program-Demo-for-Cross-Media-Event-Extraction
+多模态事件抽取，跨媒介事件抽取简单程序，需要自己替换api
